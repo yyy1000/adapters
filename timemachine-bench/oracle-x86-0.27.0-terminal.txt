@@ -1,0 +1,17 @@
+  100/100 Mean: 1.000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1:09:28 0:00:00
+timemachine-bench • oracle
+┏━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━┓
+┃ Trials ┃ Exceptions ┃  Mean ┃
+┡━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━┩
+│    100 │          0 │ 1.000 │
+└────────┴────────────┴───────┘
+┏━━━━━━━━┳━━━━━━━┓
+┃ Reward ┃ Count ┃
+┡━━━━━━━━╇━━━━━━━┩
+│ 1.0    │   100 │
+└────────┴───────┘
+Job Info
+Total runtime: 1h 9m 29s
+Results written to jobs/oracle-x86-0.27.0/result.json
+Inspect results by running `harbor view jobs`
+Share results by running `harbor upload jobs/oracle-x86-0.27.0`
